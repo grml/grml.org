@@ -116,11 +116,13 @@ Grml comes close to "argl" or "grrr" in English.
 People use this when they want to express their dissatisfaction with software (amongst other things).
 
 <h3 id="releasename"><a href="#toc">What about the release name?</a></h3>
-{{< require_release_update "2026.09" >}}
+{{< require_release_update "2026.12" >}}
 
-Codename of Grml 2026.09 is "Hättiwaritätti".
+Codename of Grml 2026.12 is "Farbspeckdrum".
 
-Austrian form of "wannabe". This release took us a while.
+A play on words poking fun at Austrian speakers' tendency to voice consonants that are unvoiced in standard German.
+"Farbspektrum" means "colour spectrum", a range of colours; see [Wikipedia](https://en.wikipedia.org/wiki/Visible_spectrum).
+"Farbspeckdrum", which is what "Farbspektrum" with a "voiced t" sounds like, would mean either a colour with bacon around it: Farbe-Speck-darum, or a whopping amount of "colour bacon" (whatever that is): Farbspeck-Trumm, with another "voiced t" becoming a "d".
 
 <h3 id="requirements"><a href="#toc">Requirements for running Grml</a></h3>
 

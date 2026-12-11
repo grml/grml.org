@@ -32,8 +32,8 @@ outputs:
 
 params:
   current_release:
-    version: "2026.09"
-    codename: "Hättiwaritätti"
+    version: "2026.12"
+    codename: "Farbspeckdrum"
   current_prerelease:
     version: ""
     codename: ""
