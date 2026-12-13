@@ -9,6 +9,9 @@ Contact our press team at: press (at) grml.org
 
 ### English
 
+* [Grml 2026.12 @ OS.watch](https://os.watch/grml/2026.12) [2026-12-11]
+* [Debian-Based Grml 2026.12 Linux Distro for SysAdmins Is Out with Linux Kernel 7.3 @ 9to5linux.com](https://9to5linux.com/debian-based-grml-2026-12-linux-distro-for-sysadmins-is-out-with-linux-kernel-7-3) [2026-12-11]
+* [Distribution Release: Grml 2026.12 @ distrowatch.com](https://distrowatch.com/13069) [2026-12-11]
 * [Grml 2026.09 released @ lwn.net](https://lwn.net/Articles/1092660/) [2026-09-04]
 * [Debian-Based Grml 2026.09 Rescue Linux Released with Linux Kernel 7.1 @ linuxiac.com](https://linuxiac.com/debian-based-grml-2026-09-rescue-linux-released-with-linux-kernel-7-1/) [2026-09-04]
 * [Distribution Release: Grml 2026.09 @ distrowatch.com](https://www.distrowatch.org/12944) [2026-09-03]
@@ -196,6 +199,7 @@ Contact our press team at: press (at) grml.org
 
 ### Other languages
 
+* [Grml 2026.12 arriva con Debian 14 Forky, Linux 7.3.6 e cloud-init per Proxmox e libvirt @ matricedigitale.it](https://www.matricedigitale.it/2026/12/11/grml-2026-12-arriva-con-debian-14-forky-linux-7-3-6-e-cloud-init-per-proxmox-e-libvirt/)
 * [Grml 2025.12: Ny Linux Distro Med Debian Og Kernel 6.17 @ linuxforum.dk](https://linuxforum.dk/grml-2025-12-ny-linux-distro-med-debian-og-kernel-6-17/)
 * [Grml 2013.02 wydany @ linux.pl](http://www.linux.pl/?id=news&show=6399)
 * [Grml 2013.02 wydany @ dug.net.pl](http://dug.net.pl/news/486/)
