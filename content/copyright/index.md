@@ -1,6 +1,5 @@
 +++
 title = 'Copyright'
-icon = 'info'
 +++
 
 All programs written for grml by the <a href="/team/">grml developers</a> are released under <a href="https://www.gnu.org/copyleft/gpl.html">the GNU General Public License</a>.

@@ -1,6 +1,5 @@
 +++
 title = 'Who is using grml'
-icon = 'face-tongue'
 +++
 
 <p>A short excerpt of some happy grml customers:</p>

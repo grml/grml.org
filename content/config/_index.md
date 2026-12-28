@@ -1,6 +1,5 @@
 +++
 title = 'Configuration'
-icon = 'floppy'
 +++
 
 Starting with version 0.5 Grml provides a configuration system.

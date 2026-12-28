@@ -1,6 +1,5 @@
 +++
 title = 'News'
-icon = 'info'
 +++
 
 <p>Get news on grml via <a href="/index.rss">RSS-feed</a>! [What is <a

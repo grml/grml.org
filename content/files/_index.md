@@ -1,6 +1,5 @@
 +++
 title = 'Files'
-icon = 'clanbomber'
 
 [params]
 iso_flavors = ['full', 'small']

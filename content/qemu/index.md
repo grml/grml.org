@@ -1,6 +1,5 @@
 +++
 title = 'QEMU'
-icon = 'clanbomber'
 +++
 
 [QEMU](https://www.qemu.org/) is an emulator for various CPUs.

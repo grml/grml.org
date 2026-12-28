@@ -1,6 +1,5 @@
 +++
 title = 'FAQ for Grml'
-icon = 'clanbomber'
 +++
 
 **Up2date:** applies to Grml version {{< param current_release.version >}}

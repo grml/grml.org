@@ -1,6 +1,5 @@
 +++
 title = 'Minutes of the Grml Developer Meeting 2010'
-icon = 'info'
 +++
 
 <h3>Data</h3>

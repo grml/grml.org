@@ -1,6 +1,5 @@
 +++
 title = 'Screenshots'
-icon = 'mycomputer'
 +++
 
 <h2 id="bootsplash">Bootsplash</h2>

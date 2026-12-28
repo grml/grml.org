@@ -1,6 +1,5 @@
 +++
 title = 'Documentation'
-icon = 'doc'
 +++
 
 ## FAQ & zsh

@@ -1,6 +1,5 @@
 +++
 title = 'Grml in the press / online / links'
-icon = 'cdrom'
 +++
 
 Contact our press team at: press (at) grml.org
