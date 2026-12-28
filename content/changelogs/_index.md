@@ -1,6 +1,5 @@
 +++
 title = 'Release Notes'
-icon = 'changelog'
 +++
 
 ## Current release

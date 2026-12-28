@@ -1,6 +1,5 @@
 +++
 title = 'grml-terminalserver'
-icon = 'clanbomber'
 +++
 
 <h2>Introduction</h2>

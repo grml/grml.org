@@ -1,6 +1,5 @@
 +++
 title = 'Reporting Bugs'
-icon = 'face-tongue'
 +++
 
 Please check for [known bugs](/bugs/known/) before reporting new ones.

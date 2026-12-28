@@ -1,6 +1,5 @@
 +++
 title = 'Zsh'
-icon = 'zsh_lover'
 +++
 
 <p><a href="#intro">Introduction</a> / <a

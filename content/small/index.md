@@ -1,6 +1,5 @@
 +++
 title = 'grml-small'
-icon = 'info'
 +++
 
 grml-small is a bootable CD (Live-CD) based on Knoppix and Debian.

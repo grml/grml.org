@@ -1,6 +1,5 @@
 +++
 title = 'Contact'
-icon = 'mail'
 +++
 
 For general questions please join the Grml user mailinglist (see below).
